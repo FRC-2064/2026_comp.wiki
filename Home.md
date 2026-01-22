@@ -1,0 +1,1 @@
+This wiki is intended to act as a reference for students working on the 2026 competition code.
